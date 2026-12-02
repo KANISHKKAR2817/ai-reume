@@ -1,0 +1,438 @@
+/* TalentOrbit Space-Inspired Visual Theme & Design System */
+
+:root {
+  /* Default: Deep Space Black & Midnight Navy */
+  --bg-primary: #070B18;         /* Deep Space Black */
+  --bg-secondary: #101A32;       /* Midnight Navy */
+  --accent-primary: #4D8DFF;     /* Electric Blue */
+  --accent-secondary: #9065FF;   /* Cosmic Purple */
+  --accent-highlight: #55E6FF;   /* Soft Cyan */
+  --accent-glow: rgba(77, 141, 255, 0.25);
+  --accent-purple-glow: rgba(144, 101, 255, 0.25);
+  --accent-cyan-glow: rgba(85, 230, 255, 0.25);
+  
+  --text-primary: #FFFFFF;       /* Pure White */
+  --text-secondary: #A6B2CC;     /* Muted Blue Grey */
+  --text-muted: #64748B;
+  
+  --glass-bg: rgba(16, 26, 50, 0.7);
+  --glass-card: rgba(16, 26, 50, 0.85);
+  --glass-border: rgba(77, 141, 255, 0.2);
+  --glass-border-hover: rgba(85, 230, 255, 0.45);
+  --glass-input-bg: rgba(7, 11, 24, 0.8);
+  --glass-input-border: rgba(77, 141, 255, 0.25);
+  --glass-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.85), 0 0 40px rgba(77, 141, 255, 0.1);
+}
+
+/* Light Mode / Cosmic Starlight Theme */
+html:not(.dark) {
+  --bg-primary: #F8FAFC;         /* Crisp Cloud Slate */
+  --bg-secondary: #FFFFFF;       /* Pure White */
+  --accent-primary: #3B82F6;     /* Electric Blue */
+  --accent-secondary: #8B5CF6;   /* Cosmic Violet */
+  --accent-highlight: #0284C7;   /* Deep Cyan */
+  --accent-glow: rgba(59, 130, 246, 0.15);
+  --accent-purple-glow: rgba(139, 92, 246, 0.15);
+  --accent-cyan-glow: rgba(2, 132, 199, 0.15);
+  
+  --text-primary: #0F172A;       /* Slate 900 */
+  --text-secondary: #475569;     /* Slate 600 */
+  --text-muted: #64748B;         /* Slate 500 */
+  
+  --glass-bg: rgba(255, 255, 255, 0.95);
+  --glass-card: #FFFFFF;
+  --glass-border: #E2E8F0;       /* Slate 200 */
+  --glass-border-hover: #93C5FD; /* Blue 300 */
+  --glass-input-bg: #FFFFFF;
+  --glass-input-border: #CBD5E1; /* Slate 300 */
+  --glass-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+/* Light Mode Global Text & Container Adaptations */
+html:not(.dark) body {
+  background-color: #F8FAFC !important;
+  color: #0F172A !important;
+}
+
+/* Glass Panels in Light Mode */
+html:not(.dark) .glass-panel,
+html:not(.dark) .glass-panel-luxury,
+html:not(.dark) .glass-card-interactive {
+  background: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 0 1px rgba(15, 23, 42, 0.04) !important;
+  color: #0F172A;
+}
+
+/* Headings in Light Mode */
+html:not(.dark) .glass-panel h1,
+html:not(.dark) .glass-panel h2,
+html:not(.dark) .glass-panel h3,
+html:not(.dark) .glass-panel h4,
+html:not(.dark) .glass-panel h5,
+html:not(.dark) .glass-panel-luxury h1,
+html:not(.dark) .glass-panel-luxury h2,
+html:not(.dark) .glass-panel-luxury h3,
+html:not(.dark) .glass-panel-luxury h4,
+html:not(.dark) .glass-card-interactive h1,
+html:not(.dark) .glass-card-interactive h2,
+html:not(.dark) .glass-card-interactive h3,
+html:not(.dark) .glass-card-interactive h4 {
+  color: #0F172A !important;
+}
+
+/* Text elements inside cards in light mode (excluding buttons and active badge pills) */
+html:not(.dark) .glass-panel :not(button):not(button *):not([class*="btn-"]):not([class*="btn-"] *):not([class*="bg-gradient"]):not([class*="bg-gradient"] *):not([class*="bg-blue"]):not([class*="bg-indigo"]):not([class*="bg-violet"]):not([class*="bg-purple"]):not([class*="bg-emerald"]):not([class*="bg-[#7667FF]"]):not([class*="bg-[#4D8DFF]"]).text-white,
+html:not(.dark) .glass-card-interactive :not(button):not(button *):not([class*="btn-"]):not([class*="btn-"] *):not([class*="bg-gradient"]):not([class*="bg-gradient"] *):not([class*="bg-blue"]):not([class*="bg-indigo"]):not([class*="bg-violet"]):not([class*="bg-purple"]):not([class*="bg-emerald"]):not([class*="bg-[#7667FF]"]):not([class*="bg-[#4D8DFF]"]).text-white {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .text-slate-300 {
+  color: #475569 !important;
+}
+
+html:not(.dark) .text-slate-200 {
+  color: #334155 !important;
+}
+
+html:not(.dark) .text-slate-400 {
+  color: #64748B !important;
+}
+
+/* Inputs and textareas */
+html:not(.dark) .glass-input,
+html:not(.dark) input.glass-input,
+html:not(.dark) textarea.glass-input {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+}
+
+html:not(.dark) .glass-input::placeholder {
+  color: #94A3B8 !important;
+}
+
+/* Sub-containers & code panels */
+html:not(.dark) .glass-panel [class*="bg-white/5"],
+html:not(.dark) .glass-panel [class*="bg-white/[0.02]"],
+html:not(.dark) .glass-panel [class*="bg-white/[0.03]"],
+html:not(.dark) .glass-panel [class*="bg-white/[0.05]"],
+html:not(.dark) .glass-panel [class*="bg-white/[0.06]"] {
+  background-color: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+  color: #1E293B !important;
+}
+
+html:not(.dark) .glass-panel [class*="bg-black/30"],
+html:not(.dark) .glass-panel [class*="bg-black/40"] {
+  background-color: #F1F5F9 !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+}
+
+/* Alert boxes */
+html:not(.dark) [class*="bg-emerald-500/10"] {
+  background-color: #ECFDF5 !important;
+  border-color: #A7F3D0 !important;
+  color: #065F46 !important;
+}
+html:not(.dark) [class*="bg-emerald-500/10"] li,
+html:not(.dark) [class*="bg-emerald-500/10"] span {
+  color: #065F46 !important;
+}
+
+html:not(.dark) [class*="bg-amber-500/10"] {
+  background-color: #FFFBEB !important;
+  border-color: #FDE68A !important;
+  color: #92400E !important;
+}
+html:not(.dark) [class*="bg-amber-500/10"] li,
+html:not(.dark) [class*="bg-amber-500/10"] span {
+  color: #92400E !important;
+}
+
+/* Borders */
+html:not(.dark) .glass-panel [class*="border-white/"] {
+  border-color: #E2E8F0 !important;
+}
+
+/* Hardcoded dark containers on CandidateOverview / HirerOverview */
+html:not(.dark) [class*="bg-[#101A32]"]:not(header):not(aside) {
+  background-color: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05) !important;
+}
+
+html:not(.dark) [class*="bg-[#070B18]"]:not(header):not(aside):not(button):not(input) {
+  background-color: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+}
+
+html:not(.dark) [class*="bg-[#101A32]"] h1,
+html:not(.dark) [class*="bg-[#101A32]"] h2,
+html:not(.dark) [class*="bg-[#101A32]"] h3,
+html:not(.dark) [class*="bg-[#101A32]"] h4,
+html:not(.dark) [class*="bg-[#070B18]"] h1,
+html:not(.dark) [class*="bg-[#070B18]"] h2,
+html:not(.dark) [class*="bg-[#070B18]"] h3,
+html:not(.dark) [class*="bg-[#070B18]"] h4 {
+  color: #0F172A !important;
+}
+
+/* Glassmorphic Space Cards & Command Panels */
+.glass-panel {
+  background: var(--glass-card);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-luxury {
+  background: var(--glass-card);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.glass-card-interactive {
+  background: var(--glass-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-interactive:hover {
+  border-color: var(--glass-border-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 28px 65px -12px rgba(0, 0, 0, 0.3), 0 0 35px var(--accent-glow);
+}
+
+/* Glass Inputs */
+.glass-input {
+  background: var(--glass-input-bg);
+  border: 1px solid var(--glass-input-border);
+  color: var(--text-primary);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all 0.25s ease;
+}
+
+.glass-input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.glass-input::placeholder {
+  color: var(--text-muted);
+}
+
+/* Cosmic Gradient Button */
+.btn-cosmic-primary {
+  background: linear-gradient(135deg, #4D8DFF 0%, #9065FF 65%, #55E6FF 100%);
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 25px -5px rgba(77, 141, 255, 0.45), 0 0 20px rgba(144, 101, 255, 0.3);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-cosmic-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px -5px rgba(77, 141, 255, 0.6), 0 0 30px rgba(85, 230, 255, 0.4);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.btn-cosmic-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-cosmic-primary:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Backwards-compatibility alias */
+.btn-luxury-primary {
+  background: linear-gradient(135deg, #4D8DFF 0%, #9065FF 65%, #55E6FF 100%);
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 25px -5px rgba(77, 141, 255, 0.45), 0 0 20px rgba(144, 101, 255, 0.3);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-luxury-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px -5px rgba(77, 141, 255, 0.6), 0 0 30px rgba(85, 230, 255, 0.4);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Subtle Shimmer for cosmic elements */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.animate-shimmer {
+  position: relative;
+}
+
+.animate-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+  animation: shimmer 3s infinite;
+}
+
+/* Floating animation for space nodes */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(8px) rotate(-1deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 8s ease-in-out infinite;
+}
+
+/* Cosmic Orbital Spin Keyframes */
+@keyframes orbitRingSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitRingCounter {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-orbit-slow {
+  animation: orbitRingSlow 30s linear infinite;
+}
+
+.animate-orbit-counter {
+  animation: orbitRingCounter 45s linear infinite;
+}
+
+/* Twinkling Star Keyframes */
+@keyframes starTwinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 4px #55E6FF);
+  }
+}
+
+.animate-star-twinkle {
+  animation: starTwinkle 3s ease-in-out infinite;
+}
+
+/* Cosmic Nebula Glow Pulse */
+@keyframes nebulaPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.08);
+  }
+}
+
+.animate-nebula-pulse {
+  animation: nebulaPulse 12s ease-in-out infinite;
+}
+
+/* Pulse glow animation for AI matching node */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 25px rgba(77, 141, 255, 0.3), 0 0 45px rgba(85, 230, 255, 0.2);
+    border-color: rgba(77, 141, 255, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(144, 101, 255, 0.5), 0 0 65px rgba(85, 230, 255, 0.4);
+    border-color: rgba(85, 230, 255, 0.8);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3.5s ease-in-out infinite;
+}
+
+/* Starfield generation utility */
+.starfield-bg {
+  background-image: 
+    radial-gradient(1px 1px at 20px 30px, currentColor, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 100px 150px, #55E6FF, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 240px 80px, #4D8DFF, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 340px 220px, #9065FF, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 420px 40px, currentColor, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 530px 180px, #4D8DFF, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 640px 120px, currentColor, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 780px 290px, #55E6FF, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 890px 70px, #9065FF, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 980px 210px, currentColor, rgba(0,0,0,0));
+  background-repeat: repeat;
+  background-size: 800px 400px;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

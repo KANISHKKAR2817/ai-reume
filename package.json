@@ -1,0 +1,24 @@
+{
+  "name": "talentorbit-platform",
+  "version": "3.0.0",
+  "description": "TalentOrbit — Your Talent. Your Universe. Your Opportunity. Futuristic AI Recruitment Platform",
+  "type": "module",
+  "scripts": {
+    "dev": "node start-dev.js",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "node backend/server.js"
+  },
+  "keywords": [
+    "talentorbit",
+    "recruitment",
+    "ai",
+    "career-universe",
+    "space-theme",
+    "ats",
+    "gemini"
+  ],
+  "author": "TalentOrbit Engineering",
+  "license": "MIT"
+}

@@ -1,0 +1,22 @@
+node_modules
+*/node_modules
+dist
+*/dist
+.DS_Store
+*.log
+
+# Environment secrets & local configuration
+.env
+.env.*
+*.env.local
+!.env.example
+!*/.env.example
+
+# Database backups, runtime DB snapshots & temporary files
+backend/data/backups/
+backend/data/*.tmp.*
+backend/data/*.corrupt.*
+backend/data/db.json
+backend/data/orbit_conversations.json
+uploads/
+tmp/
